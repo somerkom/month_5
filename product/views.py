@@ -4,7 +4,7 @@ from rest_framework import status
 from .models import Category, Product, Review
 from .serializers import CategorySerializer, ProductSerializer, ReviewSerializer
 from django.db.models import Avg, Count
-from serializers import ProductReviewsSerializer, CategoryCountSerializer
+from .serializers import ProductReviewsSerializer, CategoryCountSerializer
 
 
 @api_view(['GET'])
