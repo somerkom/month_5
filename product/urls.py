@@ -10,4 +10,7 @@ urlpatterns = [
 
     path('reviews/', views.review_list_api_view),
     path('reviews/<int:id>/', views.review_detail_api_view),
+
+    path('categories/', views.category_list_api_view),
+    path('products/reviews/', views.product_reviews_api_view),
 ]
